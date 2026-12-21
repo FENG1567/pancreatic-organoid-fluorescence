@@ -1,0 +1,7 @@
+Dataset and design,Measurement,Key observation,Evidence scope
+"DeathPro (Germany)
+Ovarian cancer monolayers at baseline and 72 h",Archived Otsu-based PI changes in current and baseline Hoechst masks,Opposite-sign effects meeting the cutoff in 13/88 wells (untreated reference) and 12/88 (all controls).,"One plate, one well per compound-dose. Compound-specific vehicles unavailable."
+"OrganoSeg2 (USA)
+Case 149 breast cancer organoids at 0 and 1 Gy",NucView sums in current versus fixed brightfield masks,Day-14 current/fixed ratios of 1.31 and 1.36 using the day-6 baseline.,One well per condition. Current-mask sums matched the exported pixel totals.
+"OME-Zarr (Switzerland)
+Mouse intestinal organoid light-sheet series",Projected organoid area and overlap with baseline,"Final IoU 0.646. Of the final projected area, 35.4% lay outside the baseline footprint.",Geometry only. The series has no death channel.

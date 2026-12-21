@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+/inputs/
+/outputs/
+*.tif
+*.tiff
+*.mat
+*.czi
+*.zip
+*.zarr/
+.DS_Store
+Thumbs.db

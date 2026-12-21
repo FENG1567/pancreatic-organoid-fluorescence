@@ -1,0 +1,2 @@
+# Preserve file bytes so the release checksums also verify after Git checkout.
+* -text

@@ -1,0 +1,9 @@
+reference	aggregation	control_wells	treated_wells	different_sign	substantive_reversals	pearson_r	sign_agreement
+untreated	pooled_positions	4	88	15	13	0.7285552877012973	0.8295454545454546
+untreated	well_medians	4	88	9	8	0.7285552877012973	0.8977272727272727
+all_controls	pooled_positions	8	88	16	12	0.7285552877012972	0.8181818181818182
+all_controls	well_medians	8	88	21	16	0.7285552877012973	0.7613636363636364
+EtOH_only_sensitivity	pooled_positions	2	88	13	12	0.7285552877012973	0.8522727272727273
+EtOH_only_sensitivity	well_medians	2	88	15	13	0.7285552877012973	0.8295454545454546
+DMSO_only_sensitivity	pooled_positions	2	88	28	25	0.7285552877012973	0.6818181818181818
+DMSO_only_sensitivity	well_medians	2	88	33	29	0.7285552877012973	0.625

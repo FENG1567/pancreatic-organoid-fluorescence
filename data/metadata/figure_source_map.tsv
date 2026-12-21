@@ -1,0 +1,25 @@
+figure	panel	source_file	source_columns	provenance	builder
+F1	A–B	data/derived/pixel_partition_field.tsv; data/derived/image_19frame_readouts.tsv; data/derived/field_endpoints.tsv	dose_nm, xy, entering_auc, excluded_auc, delta_auc; hour, s_ent, s_cens, s_dyn, s_fixR; xy, auc_delta (closure comparison)	Integration per field; verified against field_endpoints.tsv	code/figures.py
+F2	A,C	data/derived/field_endpoints.tsv	xy, dose, auc_delta, endpoint_delta	Paired before aggregation	code/figures.py
+F2	B,D	data/derived/paired_fixed_dynamic.tsv	family, dose_nm, did_fixed_minus_dynamic, pointwise_95_low, pointwise_95_high, combined_12_contrasts_95_low, combined_12_contrasts_95_high	Paired field contrasts with joint field-bootstrap intervals	code/figures.py
+F3	A	data/derived/boundary_joint_intervals.tsv	dose_nm, boundary_px, did_fixed_minus_dynamic, simultaneous_low, simultaneous_high	Field-bootstrap intervals across the dose-by-contour family	code/figures.py
+F3	B	data/derived/screening_threshold_sensitivity.tsv	dose_nm, family, region, effect_over_control_scale, threshold_multiplier	Pooled within-region vehicle SD, common signed cutoff grid	code/figures.py
+F4	all	data/derived/group_comparison_5dose.tsv	method, dose, effect_vs_ctrl, ci_low, ci_high	Archived 72 h integral contrasts and pointwise intervals	code/figures.py
+F5	A	external:OrganoID/Publication/Figure3/MTSAssay.csv	Dosage, Replicate, Viability	OrganoID Figure 3 MTSAssay.csv	code/figures.py
+F5	B–D	data/derived/published_readouts.tsv	xy, dose, delta_bf_area, delta_pi_area, ratio_pi_bf	Study-specific implementations of image-area summaries	code/figures.py
+F5	E	data/derived/screening_metrics.tsv; data/derived/fig1_dose_response.csv	readout=P95, dose, effect, ci_low, ci_high; dose, P95, density (summary agreement)	72 h per-object P95 change summarized per field and adjusted to vehicle, with pointwise field intervals	code/figures.py
+F5	F	data/derived/screening_metrics.tsv; data/derived/fig1_dose_response.csv	readout=density, dose, effect, ci_low, ci_high; dose, P95, density (summary agreement)	72 h dynamic-region integral per included pixel, with pointwise field intervals	code/figures.py
+F6	A	data/derived/deathpro_reference_effects.tsv	reference=all_controls, aggregation=pooled_positions, effect_dynamic, effect_fixed, substantive_reversal	Historical cutoff and corrected well labels	code/figures.py
+F6	B	data/derived/omezarr_motion.tsv	t, area, iou, frac_M_outside	All nonzero voxels in level-0 /labels/lumen (lumen and epithelium) projected along z	code/figures.py
+S1	A–F	data/derived/fig4_synthetic.csv	scenario, method, bias	Deterministic synthetic examples	code/plot_s1.py
+S2	A	data/derived/fig5_background.csv	dose, m0_2, m2_5, m5_10, m10_20	Archived distance bands	code/plot_s2.py
+S3	A–C	data/derived/fig6_censoring_curves.csv	dose, t, med_cens_frac, med_ent_frac, med_fix_over_dyn	Ratios of signed PI sums	code/supplementary_figures.py
+S4	A–L	data/derived/deathpro_corrected_wells.tsv	substance, dose_nm_corrected, dynamic_change, fixed_change, control	Plate-layout-checked dose sweep and references	code/supplementary_figures.py
+S5	all	external:OrganoID/Publication/Figure3/MTSAssay.csv; data/derived/screening_metrics.tsv	Dosage, Viability; readout, dose, hit_effect_gt_mdd	MTS dose median / vehicle median cutoff 0.5; historic calls	code/supplementary_figures.py
+S6	A–C	data/derived/bias_map.tsv	r, f, e, s, dyn_bias, fix_bias, p95_ratio	Deterministic disk model. Full numerical grid is available in this source table.	code/plot_s6.py
+S7	A–B	data/derived/paired_fixed_dynamic.tsv	family, dose_nm, did_fixed_minus_dynamic, within_family_95_low, within_family_95_high, combined_12_contrasts_95_low, combined_12_contrasts_95_high	Matched shared-control intervals	code/supplementary_figures.py
+S8	A	data/derived/group_sensitivity.tsv	dose_nm, method, did_fixed_minus_dynamic, pointwise_low, pointwise_high	Archived backgrounds and partial brightfield translation	code/supplementary_figures.py
+S8	B	data/derived/brightfield_translation_qc.tsv	dose_nm, frame, accepted_translation	Post-baseline frames only	code/supplementary_figures.py
+S9	A–L per dose page	data/metadata/fixed_union_source_crc.tsv; data/derived/frame_registration_crop_qc.tsv	xy, channel, file; xy, dose_nm, frame, bf_shift_accepted, registered_baseline_current_iou	OSF pixels and label outlines for all image fields at baseline and 72 h	code/render_s9.py
+S10	A–B	data/derived/background_joint_intervals.tsv	background, family, dose_nm, did, simultaneous_24_low, simultaneous_24_high	Matched old and fixed-support contrasts	code/supplementary_figures.py
+S11	A–B	data/derived/oseg2_pixel_region_check.tsv	well, culture_day_from_figure_code, baseline_mask_method, baseline_bf_frame_1based, dynamic_over_fixed_sum	Code-defined NucView display arrays, one well per condition	code/supplementary_figures.py
